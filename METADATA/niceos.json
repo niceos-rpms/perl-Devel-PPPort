@@ -1,0 +1,167 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-devel-ppport:perl-devel-ppport:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "gcc",
+      "make",
+      "perl",
+      "perl(Config)",
+      "perl(DynaLoader)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Path)",
+      "perl(FindBin)",
+      "perl(Test::Pod) >= 0.95",
+      "perl(Tie::Hash)",
+      "perl(less)",
+      "perl(lib)",
+      "perl(utf8)",
+      "perl(warnings)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(File::Spec)",
+      "perl(Test::Harness)",
+      "perl(less)",
+      "perl(utf8)",
+      "perl-Devel-PPPort = 3.73-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Devel-PPPort@3.73-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f991384dc95ef9ba9d596e582b3cde695fceeb44a93e0b8199e2a3b00fe10a1a",
+  "metadata_format": 2,
+  "package_dir": "perl-Devel-PPPort",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Devel-PPPort.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Devel-PPPort-3.68.tar.gz",
+        "gost12": "23dd1a4bf64affa24d9aead5e34e87316f4f6165e696a85f4e4c029844d27206",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Devel-PPPort-3.68.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/Devel-PPPort-3.68.tar.gz",
+        "sha256": "5290d5bb84cde9e9e61113a20c67b5d47267eb8e65a119a8a248cc96aac0badb",
+        "size": 480463,
+        "token": "https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/Devel-PPPort-3.68.tar.gz",
+        "wanted": "Devel-PPPort-3.68.tar.gz"
+      },
+      {
+        "dst_name": "Devel-PPPort-3.68-Upgrade-to-3.71.patch",
+        "gost12": "28f14c4864b632a11142a09655341b2912a1fe8c53865322a4326a2e837782b7",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "Devel-PPPort-3.68-Upgrade-to-3.71.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.68-Upgrade-to-3.71.patch",
+        "sha256": "baba5cd9f5f4cff415faece5f975caf58ccd6e431c64110ec4c5a04e1975a204",
+        "size": 149135,
+        "token": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.68-Upgrade-to-3.71.patch",
+        "wanted": "Devel-PPPort-3.68-Upgrade-to-3.71.patch"
+      },
+      {
+        "dst_name": "Devel-PPPort-3.68-Add-shebang-to-tests.patch",
+        "gost12": "7b0c8e9b33f2eeacf262340aa97f876372de3f7beccdddb7f1b4f9b92d29f406",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "Devel-PPPort-3.68-Add-shebang-to-tests.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.68-Add-shebang-to-tests.patch",
+        "sha256": "ba8b376aee7c9876564c0bdd33eef97e71b21d0d9e7e6bede476779402e6dc2c",
+        "size": 431,
+        "token": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.68-Add-shebang-to-tests.patch",
+        "wanted": "Devel-PPPort-3.68-Add-shebang-to-tests.patch"
+      },
+      {
+        "dst_name": "Devel-PPPort-3.71-Upgrade-to-3.72.patch",
+        "gost12": "31027d6d498947ab84908bef23d2f2bfa5b55d6a84237985e269552eda0fe8b3",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "Devel-PPPort-3.71-Upgrade-to-3.72.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.71-Upgrade-to-3.72.patch",
+        "sha256": "cc4a34bcc88e9d2231ee3610c3872120699016aab4bf6ec32fc0d2b20ba384a8",
+        "size": 19013,
+        "token": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.71-Upgrade-to-3.72.patch",
+        "wanted": "Devel-PPPort-3.71-Upgrade-to-3.72.patch"
+      },
+      {
+        "dst_name": "Devel-PPPort-3.72-Upgrade-to-3.73.patch",
+        "gost12": "ed82fe8f0e2579800e61ac3444b4453bd240c87d978bfa994027dfb87b4cf111",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "Devel-PPPort-3.72-Upgrade-to-3.73.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.72-Upgrade-to-3.73.patch",
+        "sha256": "8ae0d906a1d5ee88e699257fbe1e8d753708c11a5e49399b453d49ca560678c2",
+        "size": 9048,
+        "token": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.72-Upgrade-to-3.73.patch",
+        "wanted": "Devel-PPPort-3.72-Upgrade-to-3.73.patch"
+      }
+    ],
+    "patches_total": 4,
+    "sources_total": 1,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.73-1",
+    "gost12": "b17b59f0578043ac97d241490bab70e4384c6bb910c8b199d9620b6e99fcde69",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Devel-PPPort",
+    "preprocessed_sha256": "1ed541e63962bfa630fad9e0ee833053945a1c1b473dee145d2d5a9d0835a780",
+    "release": "1",
+    "sha256": "6bf82e247acaf75dbfeb6be13bc88afc9964e9a9d99f0adc83a9a87fedd1db51",
+    "summary": "Perl API portability header generator",
+    "url": "https://metacpan.org/release/Devel-PPPort",
+    "version": "3.73"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

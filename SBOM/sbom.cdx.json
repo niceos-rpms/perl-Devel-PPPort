@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-PPPort"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-PPPort",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-PPPort"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.73-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6bf82e247acaf75dbfeb6be13bc88afc9964e9a9d99f0adc83a9a87fedd1db51"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f991384dc95ef9ba9d596e582b3cde695fceeb44a93e0b8199e2a3b00fe10a1a"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-PPPort@3.73-1",
+      "type": "library",
+      "version": "3.73-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5290d5bb84cde9e9e61113a20c67b5d47267eb8e65a119a8a248cc96aac0badb"
+        }
+      ],
+      "name": "Devel-PPPort-3.68.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/Devel-PPPort-3.68.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-PPPort-3.68.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "baba5cd9f5f4cff415faece5f975caf58ccd6e431c64110ec4c5a04e1975a204"
+        }
+      ],
+      "name": "Devel-PPPort-3.68-Upgrade-to-3.71.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.68-Upgrade-to-3.71.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-PPPort-3.68-Upgrade-to-3.71.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ba8b376aee7c9876564c0bdd33eef97e71b21d0d9e7e6bede476779402e6dc2c"
+        }
+      ],
+      "name": "Devel-PPPort-3.68-Add-shebang-to-tests.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.68-Add-shebang-to-tests.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-PPPort-3.68-Add-shebang-to-tests.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cc4a34bcc88e9d2231ee3610c3872120699016aab4bf6ec32fc0d2b20ba384a8"
+        }
+      ],
+      "name": "Devel-PPPort-3.71-Upgrade-to-3.72.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.71-Upgrade-to-3.72.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-PPPort-3.71-Upgrade-to-3.72.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8ae0d906a1d5ee88e699257fbe1e8d753708c11a5e49399b453d49ca560678c2"
+        }
+      ],
+      "name": "Devel-PPPort-3.72-Upgrade-to-3.73.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Devel-PPPort/raw/rawhide/f/Devel-PPPort-3.72-Upgrade-to-3.73.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-PPPort-3.72-Upgrade-to-3.73.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-PPPort"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-PPPort",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-PPPort"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.73-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6bf82e247acaf75dbfeb6be13bc88afc9964e9a9d99f0adc83a9a87fedd1db51"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f991384dc95ef9ba9d596e582b3cde695fceeb44a93e0b8199e2a3b00fe10a1a"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-PPPort@3.73-1",
+      "type": "library",
+      "version": "3.73-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
